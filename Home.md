@@ -1,4 +1,4 @@
-Welcome to the Intern-Ally wiki!
+# Welcome to the Intern-Ally wiki!
 
 Intern-Ally is a project that I, Chi Hong Edmund Chan, came up with.
 
